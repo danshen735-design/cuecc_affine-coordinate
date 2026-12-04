@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ecc", "ecc.vcxproj", "{F582217B-7997-4EF5-AD9B-C7BB41EE22C4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F582217B-7997-4EF5-AD9B-C7BB41EE22C4}.Debug|x64.ActiveCfg = Debug|x64
+		{F582217B-7997-4EF5-AD9B-C7BB41EE22C4}.Debug|x64.Build.0 = Debug|x64
+		{F582217B-7997-4EF5-AD9B-C7BB41EE22C4}.Release|x64.ActiveCfg = Release|x64
+		{F582217B-7997-4EF5-AD9B-C7BB41EE22C4}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
